@@ -78,6 +78,21 @@
       "youtube": "https://youtu.be/NljSyHaa4Mw",
       "cover": "https://raw.githubusercontent.com/filmsbyusama/filmsbyusama/main/public/uploads/junaid-doha-hl-cover2.jpg",
       "location": "Islamabad"
+    },
+    {
+      "category": "Couples",
+      "featured": false,
+      "youtube": "https://youtu.be/qWFf9-jy2h0",
+      "couple": "Anoosha & Mustafa",
+      "title": "And Then Forever"
+    },
+    {
+      "category": "Highlights",
+      "featured": true,
+      "quality": "default",
+      "youtube": "https://youtu.be/IEo2f-Ud1fM?si=CE5KPLJUbc0tD-E9",
+      "title": "A Royal Romance",
+      "couple": "Ain & Zarrar"
     }
   ]
 }
